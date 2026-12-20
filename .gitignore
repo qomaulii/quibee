@@ -1,0 +1,9 @@
+# Java compiled files
+*.class
+bin/
+
+# Large audio asset
+asset/music/musik.wav
+
+# Temporary files
+*.log
