@@ -39,7 +39,11 @@ public class Main extends JFrame {
         latar.add(kontainer, BorderLayout.CENTER);
         setContentPane(latar);
 
+        daftarkan(WELCOME, new HalamanWelcome(this));
+        daftarkan(MENU, new HalamanMenu(this));
         daftarkan(KUIS, new HalamanKuis(this));
+        daftarkan(HASIL, new HalamanHasil(this));
+        daftarkan(RIWAYAT, new HalamanRiwayat(this));
 
         Thread threadMusik = new Thread(musik, "musik-latar");
         threadMusik.setDaemon(true);
