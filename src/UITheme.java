@@ -36,6 +36,9 @@ public final class UITheme {
     public static final Font FONT_CAPTION = new Font("Segoe UI", Font.PLAIN, 12);
     public static final Font FONT_BUTTON = new Font("Segoe UI", Font.BOLD, 13);
 
+    private UITheme() {
+    }
+
     public static void applyToFrame(JFrame frame) {
         frame.getContentPane().setBackground(APP_BACKGROUND);
         frame.getContentPane().setFont(FONT_BODY);

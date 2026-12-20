@@ -63,7 +63,8 @@ public abstract class HalamanUtama extends JPanel {
         showThemeDialog(parent, message, title, error ? UITheme.ERROR : UITheme.TEXT_PRIMARY, "OK");
     }
 
-    private static int showThemeDialog(Component parent, String message, String title, Color textColor, String... choices) {
+    private static int showThemeDialog(Component parent, String message, String title,
+            Color textColor, String... choices) {
         JTextArea text = new JTextArea(message);
         text.setFont(UITheme.FONT_BODY);
         text.setForeground(textColor);
