@@ -12,8 +12,7 @@ public abstract class HalamanUtama extends JPanel {
         UITheme.styleSecondaryText(lblPesan);
     }
 
-    public void saatDitampilkan() {
-    }
+    public abstract void saatDitampilkan();
 
     protected JPanel buatKartu() {
         return UITheme.createGlassPanel(new BorderLayout(0, 14));

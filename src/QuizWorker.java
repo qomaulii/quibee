@@ -59,6 +59,7 @@ public class QuizWorker extends SwingWorker<List<Question>, Void> {
         }
     }
 
+    // Hitung mundur kuis (implements Runnable): tiap 250 ms memperbarui label waktu di UI.
     public static class Penghitung implements Runnable {
         private final long batasNano;
         private final long mulaiNano = System.nanoTime();
@@ -110,6 +111,7 @@ public class QuizWorker extends SwingWorker<List<Question>, Void> {
         }
     }
 
+    // Simpan hasil kuis ke database (extends Thread), supaya UI tidak membeku.
     public static class SimpanHasil extends Thread {
         private final QuizDAO dao;
         private final int userId;
