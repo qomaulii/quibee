@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Dec 15, 2026 at 12:38 AM
+-- Generation Time: Dec 22, 2026 at 03:10 AM
 -- Server version: 8.4.3
 -- PHP Version: 8.3.30
 
@@ -374,7 +374,7 @@ INSERT INTO `answer_options` (`option_id`, `question_id`, `question_item_id`, `o
 (328, 56, NULL, 'E', 'Fajar dan Gita sama-sama boleh mengikuti seleksi olimpiade', NULL, 0, 5, '2026-12-12 04:54:43'),
 (329, 56, NULL, 'ANSWER_KEY', 'B', NULL, 0, 0, '2026-12-12 04:54:43'),
 (330, 57, NULL, 'A', 'Skor Lina di atas 600', NULL, 0, 1, '2026-12-12 04:54:43'),
-(331, 57, NULL, 'B', 'Lina lolos ke tahap wawancara', NULL, 0, 2, '2026-12-12 04:54:43'),
+(331, 57, NULL, 'B', 'Lina tidak lolos ke tahap wawancara', NULL, 1, 2, '2026-12-12 04:54:43'),
 (332, 57, NULL, 'C', 'Skor Lina tidak lebih dari 600', NULL, 1, 3, '2026-12-12 04:54:43'),
 (333, 57, NULL, 'D', 'Skor Lina tepat 600', NULL, 0, 4, '2026-12-12 04:54:43'),
 (334, 57, NULL, 'E', 'Lina tidak mengikuti tes', NULL, 0, 5, '2026-12-12 04:54:43'),
@@ -1757,12 +1757,6 @@ INSERT INTO `answer_options` (`option_id`, `question_id`, `question_item_id`, `o
 (1727, 298, NULL, 'D', 'Partisipasi mahasiswa dalam program magang di XYZ', NULL, 1, 4, '2026-12-12 05:18:05'),
 (1728, 298, NULL, 'E', 'Persaingan di pasar tenaga kerja sektor digital hanya dapat', NULL, 0, 5, '2026-12-12 05:18:05'),
 (1729, 298, NULL, 'ANSWER_KEY', 'D', NULL, 0, 0, '2026-12-12 05:18:05'),
-(1730, 299, NULL, 'A', 'TM, M, M, TM, M', NULL, 1, 1, '2026-12-12 05:18:05'),
-(1731, 299, NULL, 'B', 'TM, TM, M, M, TM', NULL, 0, 2, '2026-12-12 05:18:05'),
-(1732, 299, NULL, 'C', 'TM, M, TM, TM, M', NULL, 0, 3, '2026-12-12 05:18:05'),
-(1733, 299, NULL, 'D', 'M, TM, M, M, TM', NULL, 0, 4, '2026-12-12 05:18:05'),
-(1734, 299, NULL, 'E', 'M, M, TM, TM, M', NULL, 0, 5, '2026-12-12 05:18:05'),
-(1735, 299, NULL, 'ANSWER_KEY', 'A', NULL, 0, 0, '2026-12-12 05:18:05'),
 (1736, 300, NULL, 'A', '175 menit dan 28 km.', NULL, 0, 1, '2026-12-12 05:18:05'),
 (1737, 300, NULL, 'B', '160 menit dan 28 km.', NULL, 0, 2, '2026-12-12 05:18:05'),
 (1738, 300, NULL, 'C', '175 menit dan 30 km.', NULL, 1, 3, '2026-12-12 05:18:05'),
@@ -2131,12 +2125,12 @@ INSERT INTO `answer_options` (`option_id`, `question_id`, `question_item_id`, `o
 (2313, 398, NULL, 'ANSWER_KEY', 'D', NULL, 0, 0, '2026-12-12 05:27:12'),
 (2324, 401, NULL, 'A', 'Tidak mengonsumsi makanan yang mengandung antioksidan dapat merusak sel-sel tubuh', NULL, 0, 1, '2026-12-12 05:27:12'),
 (2325, 401, NULL, 'B', 'Mengonsumsi makanan yang mengandung antioksidan akan berbahaya bagi tubuh', NULL, 1, 2, '2026-12-12 05:27:12'),
-(2326, 401, NULL, 'C', 'Mengonsumsi antioksidan secara cukup dapat melindungi sel-sel tubuh dari kerusakan', NULL, 0, 3, '2026-12-12 05:27:12');
-INSERT INTO `answer_options` (`option_id`, `question_id`, `question_item_id`, `option_label`, `option_text`, `image_path`, `is_correct`, `display_order`, `created_at`) VALUES
+(2326, 401, NULL, 'C', 'Mengonsumsi antioksidan secara cukup dapat melindungi sel-sel tubuh dari kerusakan', NULL, 0, 3, '2026-12-12 05:27:12'),
 (2327, 401, NULL, 'D', 'Makanan yang mengandung antioksidan sangat digemari oleh masyarakat', NULL, 0, 4, '2026-12-12 05:27:12'),
 (2328, 401, NULL, 'E', 'Suplemen antioksidan diperlukan sebagai pengganti antioksidan alam', NULL, 0, 5, '2026-12-12 05:27:12'),
 (2329, 401, NULL, 'ANSWER_KEY', 'B', NULL, 0, 0, '2026-12-12 05:27:12'),
-(2330, 402, NULL, 'A', 'Pembangunan infrastruktur pariwisata sangat tidak memadai di negara Y', NULL, 0, 1, '2026-12-12 05:27:12'),
+(2330, 402, NULL, 'A', 'Pembangunan infrastruktur pariwisata sangat tidak memadai di negara Y', NULL, 0, 1, '2026-12-12 05:27:12');
+INSERT INTO `answer_options` (`option_id`, `question_id`, `question_item_id`, `option_label`, `option_text`, `image_path`, `is_correct`, `display_order`, `created_at`) VALUES
 (2331, 402, NULL, 'B', 'Jumlah wisatawan akan meningkat seiring dengan pengembangan infrastruktur pariwisata', NULL, 1, 2, '2026-12-12 05:27:12'),
 (2332, 402, NULL, 'C', 'Peningkatan jumlah wisatawan akan meningkatkan pengembangan infrastruktur pariwisata', NULL, 0, 3, '2026-12-12 05:27:12'),
 (2333, 402, NULL, 'D', 'Peningkatan ekonomi masyarakat telah berkembang sebelum ada pengembangan infrastruktur pariwisata', NULL, 0, 4, '2026-12-12 05:27:12'),
@@ -2313,16 +2307,6 @@ INSERT INTO `answer_options` (`option_id`, `question_id`, `question_item_id`, `o
 (2601, 296, NULL, 'C', 'Kesimpulan tersebut dapat dipastikan salah.', NULL, 0, 3, '2026-12-12 06:47:00'),
 (2602, 296, NULL, 'D', 'Kesimpulan tersebut memiliki kemungkinan salah.', NULL, 0, 4, '2026-12-12 06:47:00'),
 (2603, 296, NULL, 'E', 'Kesimpulan tidak relevan dengan informasi yang diberikan.', NULL, 0, 5, '2026-12-12 06:47:00'),
-(2609, 204, NULL, 'A', 'B, S, B, B, S', NULL, 0, 1, '2026-12-13 10:48:37'),
-(2610, 204, NULL, 'B', 'S, B, B, S, S', NULL, 0, 2, '2026-12-13 10:48:37'),
-(2611, 204, NULL, 'C', 'S, B, B, B, S', NULL, 0, 3, '2026-12-13 10:48:37'),
-(2612, 204, NULL, 'D', 'B, S, B, S, B', NULL, 0, 4, '2026-12-13 10:48:37'),
-(2613, 204, NULL, 'E', 'B, B, B, S, S', NULL, 1, 5, '2026-12-13 10:48:37'),
-(2614, 259, NULL, 'A', 'TM, TM, TM, M, M', NULL, 1, 1, '2026-12-13 10:48:37'),
-(2615, 259, NULL, 'B', 'M, TM, TM, TM, M', NULL, 0, 2, '2026-12-13 10:48:37'),
-(2616, 259, NULL, 'C', 'TM, M, TM, M, TM', NULL, 0, 3, '2026-12-13 10:48:37'),
-(2617, 259, NULL, 'D', 'M, M, TM, TM, M', NULL, 0, 4, '2026-12-13 10:48:37'),
-(2618, 259, NULL, 'E', 'TM, TM, M, M, TM', NULL, 0, 5, '2026-12-13 10:48:37'),
 (2619, 366, NULL, 'A', '1 dan 2', NULL, 0, 1, '2026-12-13 10:55:31'),
 (2620, 366, NULL, 'B', '1 dan 3', NULL, 1, 2, '2026-12-13 10:55:31'),
 (2621, 366, NULL, 'C', '3 dan 4', NULL, 0, 3, '2026-12-13 10:55:31'),
@@ -2412,7 +2396,37 @@ INSERT INTO `answer_options` (`option_id`, `question_id`, `question_item_id`, `o
 (2705, 171, NULL, 'B', '60, 43', NULL, 0, 2, '2026-12-13 10:55:31'),
 (2706, 171, NULL, 'C', '41, 58', NULL, 0, 3, '2026-12-13 10:55:31'),
 (2707, 171, NULL, 'D', '40, 59', NULL, 0, 4, '2026-12-13 10:55:31'),
-(2708, 171, NULL, 'E', '39, 60', NULL, 0, 5, '2026-12-13 10:55:31');
+(2708, 171, NULL, 'E', '39, 60', NULL, 0, 5, '2026-12-13 10:55:31'),
+(2709, 204, 43, 'A', 'Memperlemah (B)', NULL, 1, 1, '2026-12-22 03:00:12'),
+(2710, 204, 44, 'A', 'Memperlemah (B)', NULL, 1, 1, '2026-12-22 03:00:12'),
+(2711, 204, 45, 'A', 'Memperlemah (B)', NULL, 1, 1, '2026-12-22 03:00:12'),
+(2712, 204, 46, 'A', 'Memperlemah (B)', NULL, 0, 1, '2026-12-22 03:00:12'),
+(2713, 204, 47, 'A', 'Memperlemah (B)', NULL, 0, 1, '2026-12-22 03:00:12'),
+(2716, 204, 43, 'B', 'Tidak memperlemah (S)', NULL, 0, 2, '2026-12-22 03:00:12'),
+(2717, 204, 44, 'B', 'Tidak memperlemah (S)', NULL, 0, 2, '2026-12-22 03:00:12'),
+(2718, 204, 45, 'B', 'Tidak memperlemah (S)', NULL, 0, 2, '2026-12-22 03:00:12'),
+(2719, 204, 46, 'B', 'Tidak memperlemah (S)', NULL, 1, 2, '2026-12-22 03:00:12'),
+(2720, 204, 47, 'B', 'Tidak memperlemah (S)', NULL, 1, 2, '2026-12-22 03:00:12'),
+(2723, 259, 48, 'A', 'Memperlemah (M)', NULL, 0, 1, '2026-12-22 03:00:12'),
+(2724, 259, 49, 'A', 'Memperlemah (M)', NULL, 0, 1, '2026-12-22 03:00:12'),
+(2725, 259, 50, 'A', 'Memperlemah (M)', NULL, 0, 1, '2026-12-22 03:00:12'),
+(2726, 259, 51, 'A', 'Memperlemah (M)', NULL, 1, 1, '2026-12-22 03:00:12'),
+(2727, 259, 52, 'A', 'Memperlemah (M)', NULL, 1, 1, '2026-12-22 03:00:12'),
+(2730, 259, 48, 'B', 'Tidak memperlemah (TM)', NULL, 1, 2, '2026-12-22 03:00:12'),
+(2731, 259, 49, 'B', 'Tidak memperlemah (TM)', NULL, 1, 2, '2026-12-22 03:00:12'),
+(2732, 259, 50, 'B', 'Tidak memperlemah (TM)', NULL, 1, 2, '2026-12-22 03:00:12'),
+(2733, 259, 51, 'B', 'Tidak memperlemah (TM)', NULL, 0, 2, '2026-12-22 03:00:12'),
+(2734, 259, 52, 'B', 'Tidak memperlemah (TM)', NULL, 0, 2, '2026-12-22 03:00:12'),
+(2737, 299, 53, 'A', 'Memperkuat (M)', NULL, 0, 1, '2026-12-22 03:00:12'),
+(2738, 299, 54, 'A', 'Memperkuat (M)', NULL, 1, 1, '2026-12-22 03:00:12'),
+(2739, 299, 55, 'A', 'Memperkuat (M)', NULL, 1, 1, '2026-12-22 03:00:12'),
+(2740, 299, 56, 'A', 'Memperkuat (M)', NULL, 0, 1, '2026-12-22 03:00:12'),
+(2741, 299, 57, 'A', 'Memperkuat (M)', NULL, 1, 1, '2026-12-22 03:00:12'),
+(2744, 299, 53, 'B', 'Tidak memperkuat (TM)', NULL, 1, 2, '2026-12-22 03:00:12'),
+(2745, 299, 54, 'B', 'Tidak memperkuat (TM)', NULL, 0, 2, '2026-12-22 03:00:12'),
+(2746, 299, 55, 'B', 'Tidak memperkuat (TM)', NULL, 0, 2, '2026-12-22 03:00:12'),
+(2747, 299, 56, 'B', 'Tidak memperkuat (TM)', NULL, 1, 2, '2026-12-22 03:00:12'),
+(2748, 299, 57, 'B', 'Tidak memperkuat (TM)', NULL, 0, 2, '2026-12-22 03:00:12');
 
 -- --------------------------------------------------------
 
@@ -2589,7 +2603,7 @@ INSERT INTO `questions` (`question_id`, `category_id`, `level_id`, `stimulus_id`
 (54, 2, 24, NULL, 1, 53, '53', 'SINGLE_CHOICE', 'Ingkaran dari pernyataan \"Semua peserta membawa pensil 2B\" adalah ...', NULL, 'Langkah 1: ingkaran membuat pernyataan bernilai kebalikannya. Pernyataan \"semua peserta membawa\" menjadi salah cukup jika ada satu saja peserta yang tidak membawa. Langkah 2: aturannya, ingkaran \"semua A adalah B\" adalah \"ada (sebagian) A yang bukan B\". Langkah 3: opsi A dan B terlalu kuat (keduanya bisa sama-sama salah dengan pernyataan awal), sedangkan opsi D dan E tidak bertentangan dengan pernyataan awal. Jadi jawaban yang tepat adalah C.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 04:54:43', '2026-12-12 04:54:43'),
 (55, 2, 24, NULL, 1, 54, '54', 'SINGLE_CHOICE', 'Empat siswa, yaitu Ana, Budi, Citra, dan Dodi, duduk berjajar dari kiri ke kanan di kursi nomor 1 sampai 4. Citra duduk tepat di sebelah kanan Ana. Budi tidak duduk di ujung. Dodi duduk di kursi nomor 1. Siswa yang duduk di kursi nomor 4 adalah ...', NULL, 'Langkah 1: Dodi di kursi 1, jadi Ana, Budi, dan Citra mengisi kursi 2, 3, dan 4. Langkah 2: Citra tepat di kanan Ana, sehingga kemungkinannya Ana-Citra di kursi 2-3 atau di kursi 3-4. Langkah 3: jika Ana-Citra di kursi 2-3, Budi terpaksa di kursi 4, padahal Budi tidak boleh di ujung. Jadi Ana-Citra di kursi 3-4 dan Budi di kursi 2. Urutan lengkapnya Dodi, Budi, Ana, Citra, sehingga kursi 4 ditempati Citra. Jadi jawaban yang tepat adalah C.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 04:54:43', '2026-12-12 04:54:43'),
 (56, 2, 24, NULL, 1, 55, '55', 'SINGLE_CHOICE', 'Siswa boleh mengikuti seleksi olimpiade hanya jika nilai rapor matematikanya minimal 85. Nilai rapor matematika Fajar 80, sedangkan nilai rapor matematika Gita 90. Simpulan yang pasti benar adalah ...', NULL, 'Langkah 1: bentuk \"p hanya jika q\" berarti \"jika p, maka q\". Di sini: jika siswa boleh ikut seleksi, maka nilainya minimal 85. Nilai minimal 85 adalah syarat perlu, bukan syarat cukup. Langkah 2: nilai Fajar 80, jadi syaratnya tidak terpenuhi. Dengan modus tollens, Fajar tidak boleh ikut seleksi. Langkah 3: Gita memenuhi syarat perlu, tetapi itu tidak menjamin ia pasti ikut atau pasti boleh ikut, karena bisa ada syarat lain. Jadi opsi C dan E tidak pasti, sedangkan opsi D bertentangan dengan informasi. Jadi jawaban yang tepat adalah B.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 04:54:43', '2026-12-12 04:54:43'),
-(57, 2, 24, NULL, 1, 56, '56', 'SINGLE_CHOICE', 'Setiap peserta yang skornya di atas 600 lolos ke tahap wawancara. Semua peserta yang lolos ke tahap wawancara mendapat sertifikat. Lina tidak mendapat sertifikat. Simpulan yang pasti benar adalah ...', NULL, 'Langkah 1: rangkai kedua premis menjadi satu (silogisme hipotetis): jika skor di atas 600, maka mendapat sertifikat. Langkah 2: Lina tidak mendapat sertifikat, jadi dengan modus tollens skor Lina tidak di atas 600, artinya kurang dari atau sama dengan 600. Langkah 3: opsi D terlalu spesifik karena skor Lina bisa berapa saja yang tidak lebih dari 600, dan opsi E menambah informasi yang tidak ada di premis. Jadi jawaban yang tepat adalah C.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 04:54:43', '2026-12-12 04:54:43'),
+(57, 2, 24, NULL, 1, 56, '56', 'MULTIPLE_SELECT', 'Setiap peserta yang skornya di atas 600 lolos ke tahap wawancara. Semua peserta yang lolos ke tahap wawancara mendapat sertifikat. Lina tidak mendapat sertifikat. Simpulan yang pasti benar adalah ...', NULL, 'Langkah 1: rangkai kedua premis menjadi satu (silogisme hipotetis): jika skor di atas 600, maka lolos wawancara, dan jika lolos wawancara, maka mendapat sertifikat. Langkah 2: Lina tidak mendapat sertifikat, jadi dengan modus tollens Lina tidak lolos ke tahap wawancara (opsi B), dan karena itu skor Lina tidak di atas 600, artinya kurang dari atau sama dengan 600 (opsi C). Langkah 3: opsi D terlalu spesifik karena skor Lina bisa berapa saja yang tidak lebih dari 600, opsi A bertentangan dengan opsi C, dan opsi E menambah informasi yang tidak ada di premis. Jadi jawaban yang tepat adalah B dan C.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 04:54:43', '2026-12-22 03:02:34'),
 (58, 2, 24, NULL, 1, 57, '57', 'SINGLE_CHOICE', 'Bu Ambar adalah supervisor pada kantor Mulya Hati. Setiap supervisor bertanggung jawab atas kinerja karyawan. Kesimpulan yang tepat adalah', NULL, 'Bu Ambar merupakan supervisor. Premis kedua menyatakan bahwa setiap supervisor bertanggung jawab atas kinerja karyawan. Karena Bu Ambar termasuk supervisor, ketentuan tersebut berlaku kepadanya. Oleh karena itu, simpulan yang tepat adalah Bu Ambar bertanggung jawab atas kinerja karyawannya, yaitu pilihan D.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 04:54:43', '2026-12-12 04:54:43'),
 (59, 2, 24, NULL, 1, 58, '58', 'SINGLE_CHOICE', 'Jika sebuah mobil dalam kondisi prima, maka ia tidak akan mogok di jalan. Sebuah mobil mogok di jalan. Apa kesimpulan yang paling benar?', NULL, 'Jawaban: E Pernyataan asumsi: Jika sebuah mobil dalam kondisi prima, maka ia tidak akan mogok di jalan. Fakta yang diberikan: Sebuah mobil mogok di jalan. Simpulan yang dapat diambil: Mobil tersebut tidak dalam kondisi prima. Dengan demikian, penalaran logika yang digunakan dalam pertanyaan ini adalah bahwa jika A (mobil dalam kondisi prima) maka B (tidak mogok di jalan). Karena B tidak terpenuhi (mobil mogok di jalan), maka kita dapat menyimpulkan bahwa A juga tidak terpenuhi. Jadi, jawaban yang paling tepat adalah E. Mobil tersebut tidak dalam kondisi prima. SOAL NOMOR 58', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 04:54:43', '2026-12-12 04:54:43'),
 (60, 2, 24, NULL, 1, 59, '59', 'SINGLE_CHOICE', 'Seorang pakar kecerdasan buatan (AI), Dr. Ani, telah melakukan penelitian tentang dampak implementasi teknologi AI yang semakin luas dalam berbagai industri. Dr. Ani menemukan bahwa pertumbuhan pesat AI dapat memberikan manfaat besar bagi efisiensi dan inovasi, tetapi juga menimbulkan sejumlah tantangan serius terkait etika, privasi, dan ketidaksetaraan. Menurut Dr. Ani, perkembangan AI telah mengubah cara kita bekerja, belajar, dan berinteraksi dengan teknologi. Penggunaan AI dalam otomatisasi proses bisnis telah meningkatkan produktivitas dan mempercepat pengambilan keputusan di banyak sektor industri. Namun, implementasi AI juga telah menciptakan kekhawatiran tentang penggantian pekerja manusia oleh mesin, meningkatkan ketidaksetaraan ekonomi, dan mengancam stabilitas pekerjaan. Selain itu, isu-isu terkait etika dan privasi menjadi semakin penting seiring dengan meningkatnya penggunaan AI dalam analisis data dan pengambilan keputusan. Dr. Ani menyimpulkan bahwa algoritma AI rentan terhadap bias dan diskriminasi, yang dapat memperkuat ketidaksetaraan sosial dan merugikan kelompok rentan dalam masyarakat. Penggunaan AI juga menghadirkan tantangan baru terkait dengan keamanan data dan privasi pengguna. Dr. Ani menyoroti bahwa dengan kuantitas data yang besar yang dikumpulkan oleh sistem AI, perlindungan terhadap informasi pribadi menjadi semakin penting dalam era digital ini. Jika tidak ada langkah-langkah yang tepat untuk mengatasi tantangan-tantangan ini, Dr. Ani menekankan bahwa perkembangan AI dapat menghasilkan dampak yang tidak diinginkan pada masyarakat dan mengancam keberlangsungan teknologi yang berkelanjutan. Oleh karena itu, penting bagi pemangku kepentingan untuk bekerja sama dalam merancang kebijakan yang mempromosikan penggunaan AI yang bertanggung jawab dan inklusif bagi semua orang. Berdasarkan informasi pada paragraf 5, manakah simpulan berikut paling tepat?', NULL, 'Premis menyatakan bahwa jika tidak ada langkah yang tepat untuk mengatasi tantangan AI, perkembangan AI dapat menghasilkan dampak yang tidak diinginkan dan mengancam keberlangsungan teknologi berkelanjutan. Misalkan P berarti langkah yang tepat tidak dilakukan dan Q berarti dampak negatif tersebut terjadi. Bentuk premis adalah P → Q. Kontraposisi yang ekuivalen adalah ¬Q → ¬P, yaitu jika dampak negatif tidak terjadi, berarti langkah yang tepat telah dilakukan. Pernyataan tersebut sesuai dengan pilihan D.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 04:54:43', '2026-12-12 04:54:43'),
@@ -2737,7 +2751,7 @@ INSERT INTO `questions` (`question_id`, `category_id`, `level_id`, `stimulus_id`
 (201, 3, 37, NULL, 8, 99, '99', 'SINGLE_CHOICE', '2, 3, 4, 7, 8, 11, …., …. Berapakah nilai yang tepat untuk mengisi barisan tersebut?', NULL, '(A) 16, 15 2, 3, 4, 7, 8, 11, …, … Barisan ini memiliki 2 pola atau pola selang-seling. Perhatikan baris berwarna kuning dan hijau. Pola berwarna kuning adalah ×2. Jadi, pola selanjutnya adalah 8 × 2 = 16. Pola berwarna hijau adalah +4. Jadi, pola selanjutnya adalah 11 + 4 = 15.', 'OFFICIAL', 'VERIFIED', 10.00, 0.00, NULL, 1, '2026-12-12 05:15:35', '2026-12-13 11:03:49'),
 (202, 3, 37, NULL, 8, 100, '100', 'SINGLE_CHOICE', '1, 1, 2, 3, 5, 8, 13, …., …. Berapakah nilai yang tepat untuk mengisi barisan tersebut?', NULL, '(C) 21, 34 1, 1, 2, 3, 5, 8, 13, …, … Pola pada barisan ini adalah pola Fibonacci. Jadi, pola selanjutnya adalah 8 + 13 = 21 dan 21 + 13 = 34.', 'OFFICIAL', 'VERIFIED', 10.00, 0.00, NULL, 1, '2026-12-12 05:15:35', '2026-12-13 11:03:49'),
 (203, 4, 2, NULL, 9, 1, '1', 'SINGLE_CHOICE', 'Shopaholic atau kecanduan belanja dapat mengakibatkan seseorang terlilit utang dan hal ini perlahan akan dapat berdampak terhadap keinginan untuk melukai diri sendiri. Tentu saja hal tersebut terjadi karena Pecandu sering mengalami kecemasan dan depresi. Belanja bisa menjadi cara untuk mengatasi stres, kecemasan, dan depresi. Manakah simpulan berikut yang BENAR?', NULL, 'Premis menyatakan kecanduan belanja berkaitan dengan utang, sedangkan kecemasan dan depresi dialami pecandu serta berkaitan dengan keinginan melukai diri. Pilihan B paling sesuai dengan hubungan yang dinyatakan dalam bacaan; pilihan lain menambahkan hubungan sebab-akibat yang tidak dinyatakan secara langsung.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
-(204, 4, 2, NULL, 9, 2, '2', 'SINGLE_CHOICE', 'Sebuah penelitian terbaru menunjukkan bahwa minum kopi dapat menurunkan risiko terkena penyakit Alzheimer pada usia lanjut. Selain itu, penelitian juga menunjukkan bahwa kopi dapat membantu meningkatkan kinerja kognitif pada orang dewasa muda yang sedang menjalani ujian.\r\n\r\nTentukan apakah tiap pernyataan berikut memperlemah (B) atau tidak memperlemah (S) pernyataan di atas.\r\n1. Kopi memiliki efek samping yang cukup berbahaya bagi tubuh.\r\n2. Minum kopi membuat semakin sulit fokus dalam menjawab ujian karena lambatnya proses kognitif.\r\n3. Seseorang rajin minum kopi pada masa mudanya namun terkena Alzheimer saat usia lanjut.\r\n4. Minum kopi disarankan untuk individu yang memiliki asam lambung.\r\n5. Seseorang meminum kopi saat ujian membantunya tetap fokus dan konsentrasi.\r\n\r\nManakah pola jawaban yang benar untuk pernyataan 1 sampai 5?', NULL, 'Klaim penelitian ada dua: kopi menurunkan risiko Alzheimer dan kopi membantu kinerja kognitif saat ujian. Pernyataan 1 memperlemah karena menyebut sisi buruk kopi bagi tubuh. Pernyataan 2 memperlemah klaim kinerja kognitif, dan pernyataan 3 memperlemah klaim risiko Alzheimer. Pernyataan 4 tidak berkaitan dengan kedua klaim, sedangkan pernyataan 5 justru mendukung klaim. Jadi pola yang benar adalah B, B, B, S, S.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 10:48:37'),
+(204, 4, 2, NULL, 9, 2, '2', 'MATRIX', 'Sebuah penelitian terbaru menunjukkan bahwa minum kopi dapat menurunkan risiko terkena penyakit Alzheimer pada usia lanjut. Selain itu, penelitian juga menunjukkan bahwa kopi dapat membantu meningkatkan kinerja kognitif pada orang dewasa muda yang sedang menjalani ujian.\r\n\r\nTentukan apakah tiap pernyataan berikut memperlemah (B) atau tidak memperlemah (S) pernyataan di atas.', NULL, 'Klaim penelitian ada dua: kopi menurunkan risiko Alzheimer dan kopi membantu kinerja kognitif saat ujian. Pernyataan 1 memperlemah karena menyebut sisi buruk kopi bagi tubuh. Pernyataan 2 memperlemah klaim kinerja kognitif, dan pernyataan 3 memperlemah klaim risiko Alzheimer. Pernyataan 4 tidak berkaitan dengan kedua klaim, sedangkan pernyataan 5 justru mendukung klaim. Jadi pola yang benar adalah B, B, B, S, S.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-22 03:00:12'),
 (205, 4, 2, NULL, 9, 3, '3', 'SINGLE_CHOICE', 'Telur adalah sumber protein hewani yang terjangkau dan mudah diolah menjadi beraneka ragam masakan. Bahan pangan ini mengandung hampir semua nutrisi yang dibutuhkan tubuh, termasuk protein, sebanyak 6 gram per satu butir berukuran besar. Dilansir dari Healthline, telur juga mengandung semua asam amino esensial dalam rasio yang tepat, sehingga tubuh mampu memanfaatkan protein di dalamnya secara utuh. Namun konsumsi telur lebih dari dua butir dalam sehari memberi dampak buruk pada tubuh. Pernyataan dibawah ini yang PASTI SALAH adalah?', NULL, 'Bacaan menyebutkan secara eksplisit bahwa konsumsi lebih dari dua butir telur sehari dapat berdampak buruk bagi tubuh. Opsi D menyatakan sebaliknya, yakni telur tetap tidak berdampak buruk meskipun dikonsumsi lebih dari dua butir, sehingga bertentangan langsung dengan informasi.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
 (206, 4, 2, NULL, 9, 4, '4', 'SINGLE_CHOICE', 'Kelulusan bimbingan belajar Prosus Inten selalu mengalami peningkatan. Manakah pernyataan berikut yang dapat MEMPERLEMAH kalimat di atas?', NULL, 'Klaim menyatakan kelulusan Prosus Inten selalu meningkat. Informasi bahwa tenaga pengajarnya kurang berkualitas dapat meragukan kualitas proses pembelajaran dan keberlanjutan peningkatan kelulusan, sehingga paling berpotensi melemahkan klaim.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
 (207, 4, 2, NULL, 9, 5, '5', 'SINGLE_CHOICE', 'Jika Budi makan nasi maka Budi akan minum es teh manis. Budi tidak makan buah jika Budi minum es teh manis. Budi akan sakit perut jika ia tidak makan buah. Kesimpulan dari pernyataan tersebut adalah..', NULL, 'Misalkan P = Budi makan nasi, Q = Budi minum es teh manis, R = Budi makan buah, dan S = Budi sakit perut. Premis membentuk P→Q, Q→¬R, dan ¬R→S; rantai tersebut menghasilkan P→S, yaitu Budi sakit perut jika makan nasi.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
@@ -2793,7 +2807,7 @@ INSERT INTO `questions` (`question_id`, `category_id`, `level_id`, `stimulus_id`
 (256, 4, 22, NULL, 14, 54, '54', 'SINGLE_CHOICE', 'Al Kindi adalah seorang atlet berbakat yang ingin meningkatkan performanya sebelum turnamen besar. Karena keterbatasan waktu latihan harian, Randi harus memilih salah satu dari tiga fokus latihan: Latihan Beban, Lari Maraton, atau Yoga Intensif. Jika Randi melakukan Latihan Beban, maka kekuatan ototnya akan meningkat secara signifikan. Jika Randi melakukan Lari Maraton, maka ketahanan pernapasannya akan menjadi sangat kuat. Jika Randi melakukan Yoga Intensif, maka kelenturan tubuhnya akan meningkat pesat. Berdasarkan informasi di atas, manakah pernyataan berikut yang PALING TEPAT menggambarkan keputusan Randi?', NULL, 'Randi hanya dapat memilih satu dari tiga fokus latihan. Setiap pilihan menghasilkan peningkatan pada kemampuan yang berbeda; karena itu, jika memilih salah satu, salah satu dari kekuatan otot, ketahanan pernapasan, atau kelenturan akan meningkat. Opsi D mempertahankan struktur pilihan tersebut.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
 (257, 4, 22, NULL, 14, 55, '55', 'SINGLE_CHOICE', 'Ahli A menyatakan bahwa sistem transportasi publik di Kota P lebih efisien dalam mengurai kemacetan dibandingkan dengan Kota Q. Ahli B menyatakan bahwa pemerintah Kota Q kurang memberikan subsidi untuk tarif transportasi umum bagi pelajar. TO at Home & Progres TO-8 Halaman 5 dari 50 halaman EVERY DAY IS MY HAPPY DAY Penalaran Umum Jumlah soal Waktu : 30 : 30 menit PROSUS INTEN T.A 2025/2026 Fakta menunjukkan bahwa rata-rata waktu tempuh perjalanan komuter menggunakan moda transportasi umum di Kota Q jauh lebih singkat dibandingkan di Kota P. Manakah pernyataan yang PALING TEPAT mengenai hubungan fakta tersebut dengan pernyataan ahli?', NULL, 'Perbandingan dua ahli harus diuji menggunakan data yang disediakan pada lanjutan soal. Jawaban resmi B berarti data pada butir tersebut mendukung pernyataan ahli B; dasar penilaiannya adalah apakah informasi yang disajikan menunjukkan keunggulan atau kelemahan sistem transportasi Kota Q.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
 (258, 4, 22, NULL, 14, 56, '56', 'SINGLE_CHOICE', 'Untuk meningkatkan pelayanan kesehatan di wilayah kepulauan, Pemerintah Kabupaten Y mengusulkan dua program kepada DPRD, yaitu pertama, pengadaan kapal kesehatan keliling, dan kedua, pelatihan tenaga kesehatan darurat. Jika program pertama disetujui DPRD, Pemerintah Kabupaten Y akan mengajukan bantuan dana ke pemerintah pusat. Jika program kedua disetujui, Pemerintah Kabupaten Y akan menjalin kerja sama dengan rumah sakit provinsi. Jika Pemerintah Kabupaten Y tidak mengajukan bantuan dana ke pemerintah pusat dan tidak menjalin kerja sama dengan rumah sakit provinsi, manakah simpulan yang PALING TEPAT?', NULL, 'Jika program pertama disetujui, pemerintah mengajukan bantuan dana; jika program kedua disetujui, pemerintah menjalin kerja sama dengan rumah sakit provinsi. Karena kedua tindakan lanjutan tidak dilakukan, melalui kontraposisi kedua program tidak disetujui. Jawaban D.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
-(259, 4, 22, NULL, 14, 57, '57', 'SINGLE_CHOICE', 'Berjualan secara online sangat marak karena tidak adanya pengeluaran untuk sewa tempat. Seorang pengamat ekonomi menyatakan bahwa bisnis berjualan secara daring (online shop) merupakan sektor yang paling tahan terhadap krisis ekonomi. Hal ini dikarenakan biaya operasional yang rendah dan jangkauan pasar yang sangat luas hingga ke pelosok daerah.\r\n\r\nTentukan apakah tiap pernyataan berikut memperlemah (M) atau tidak memperlemah (TM) pendapat pengamat tersebut.\r\n1. Banyak toko fisik yang tutup karena tidak mampu bersaing harga dengan toko daring.\r\n2. Kemudahan akses internet hingga ke desa memudahkan masyarakat untuk berbelanja daring tanpa harus pergi ke kota.\r\n3. Kurangnya regulasi hukum membuat banyak aksi penipuan yang merugikan penjual maupun pembeli dalam transaksi daring.\r\n4. Saat krisis ekonomi, daya beli masyarakat menurun drastis sehingga penjualan di platform daring ikut merosot tajam.\r\n5. Biaya pemasaran digital (iklan media sosial) saat krisis ekonomi semakin mahal seiring banyaknya pesaing yang berjualan daring.\r\n\r\nManakah pola jawaban yang benar untuk pernyataan 1 sampai 5?', NULL, 'Pendapat pengamat bertumpu pada dua alasan: biaya operasional rendah dan jangkauan pasar luas. Pernyataan 1 dan 2 mendukung keunggulan toko daring, sehingga tidak memperlemah. Pernyataan 3 tentang penipuan tidak menyentuh biaya operasional maupun jangkauan pasar, sehingga juga tidak memperlemah. Pernyataan 4 memperlemah karena daya beli yang turun membuat penjualan daring ikut merosot saat krisis. Pernyataan 5 memperlemah karena biaya pemasaran yang naik mengikis keunggulan biaya operasional rendah. Jadi pola yang benar adalah TM, TM, TM, M, M.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 10:48:37'),
+(259, 4, 22, NULL, 14, 57, '57', 'MATRIX', 'Berjualan secara online sangat marak karena tidak adanya pengeluaran untuk sewa tempat. Seorang pengamat ekonomi menyatakan bahwa bisnis berjualan secara daring (online shop) merupakan sektor yang paling tahan terhadap krisis ekonomi. Hal ini dikarenakan biaya operasional yang rendah dan jangkauan pasar yang sangat luas hingga ke pelosok daerah.\r\n\r\nTentukan apakah tiap pernyataan berikut memperlemah (M) atau tidak memperlemah (TM) pendapat pengamat tersebut.', NULL, 'Pendapat pengamat bertumpu pada dua alasan: biaya operasional rendah dan jangkauan pasar luas. Pernyataan 1 dan 2 mendukung keunggulan toko daring, sehingga tidak memperlemah. Pernyataan 3 tentang penipuan tidak menyentuh biaya operasional maupun jangkauan pasar, sehingga juga tidak memperlemah. Pernyataan 4 memperlemah karena daya beli yang turun membuat penjualan daring ikut merosot saat krisis. Pernyataan 5 memperlemah karena biaya pemasaran yang naik mengikis keunggulan biaya operasional rendah. Jadi pola yang benar adalah TM, TM, TM, M, M.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-22 03:00:12'),
 (260, 4, 22, NULL, 14, 58, '58', 'SINGLE_CHOICE', 'Jumlah penjualan tiket bioskop di Kota X pada lima hari berturut-turut mulai hari kedua sampai hari keenam adalah 210, 230, 250, 270, dan 290 tiket. Sementara itu, penjualan tiket bioskop di Kota Y pada lima hari yang sama adalah 150, 165, 180, 195, dan 210 tiket. Jika tren kenaikan jumlah tiket yang terjual di setiap kota bersifat konstan, berapakah jumlah tiket yang terjual di masing-masing kota pada hari pertama?', NULL, 'Jumlah tiket hari kedua sampai keenam Kota X naik 20 setiap hari, sehingga hari pertama = 210−20 = 190. Kota Y naik 15 setiap hari, sehingga hari pertama = 150−15 = 135. Jawaban B.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
 (261, 4, 22, 77, 14, 59, '59', 'SINGLE_CHOICE', 'Lima jenis barang dengan jumlah tertentu mengisi sebuah kontainer. Berikut adalah daftar jumlah dan berat masing- masing barang tersebut. Barang Jumlah Berat Satuan M 100 100 N 150 90 O 300 60 P 200 80 R 250 70 Barang manakah yang menyumbang berat PALING BESAR terhadap kontainer tersebut?', NULL, 'Hitung kontribusi berat tiap barang dengan mengalikan jumlah dan berat satuan. Hasilnya M 10.000, N 13.500, O 18.000, P 16.000, dan R 17.500; kontribusi terbesar berasal dari O.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
 (262, 4, 22, NULL, 14, 60, '60', 'SINGLE_CHOICE', 'Tahun ini, jumlah pendaftar di SMA Merdeka adalah 420 siswa. Jumlah ini 15% lebih banyak dibandingkan jumlah pendaftar pada tahun lalu. Berapakah jumlah pendaftar di SMA Merdeka pada tahun lalu? (Pilih angka yang mendekati)', NULL, 'Jumlah tahun ini 420 adalah 115% dari jumlah tahun lalu. Jumlah tahun lalu = 420 ÷ 1,15 ≈ 365,22, sehingga nilai terdekat adalah 365 siswa, yaitu opsi B.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
@@ -2834,7 +2848,7 @@ INSERT INTO `questions` (`question_id`, `category_id`, `level_id`, `stimulus_id`
 (296, 4, 38, NULL, 18, 94, '94', 'SINGLE_CHOICE', 'Untuk bisa mengimpor beras dalam jumlah besar, sebuah perusahaan di wilayah XAM harus memiliki izin impor dari Kementerian Perdagangan. Perusahaan pengimpor beras di wilayah tersebut tidak boleh menjual beras melebihi harga eceran tertinggi (HET) yang ditetapkan pemerintah. Perusahaan X selalu menjual beras 20% di atas HET wilayah XAM. Kesimpulannya, Perusahaan X tidak pernah mengimpor beras dalam jumlah besar. Manakah pernyataan berikut yang menggambarkan kualitas kesimpulan tersebut? A. Kesimpulan tersebut dapat dipastikan benar. B. Kesimpulan tersebut memiliki kemungkinan benar. C. Kesimpulan tersebut dapat dipastikan salah. D. Kesimpulan tersebut memiliki kemungkinan salah. E. Kesimpulan tidak relevan dengan informasi yang diberikan. TO at Home & Progres TO-12 Halaman 4 dari 48 halaman EVERY DAY IS MY HAPPY DAY Penalaran Umum Jumlah soal Waktu : 30 : 30 menit PROSUS INTEN T.A 2025/2026', NULL, 'Perusahaan pengimpor beras dalam jumlah besar harus memiliki izin, dan tidak boleh menjual di atas HET. Perusahaan X menjual 20% di atas HET; hal itu menunjukkan pelanggaran aturan penjualan, tetapi tidak membuktikan bahwa perusahaan tidak pernah mengimpor dalam jumlah besar. Kesimpulan tersebut hanya mungkin benar, bukan pasti benar.', 'AUTHORED', 'VERIFIED', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
 (297, 4, 38, NULL, 18, 95, '95', 'SINGLE_CHOICE', 'Sebuah perusahaan teknologi besar baru saja merenovasi kantornya dengan fasilitas gym mewah dan area olahraga terbuka untuk meningkatkan kebugaran karyawannya. Awalnya, tingkat kehadiran karyawan di gym sangat tinggi dan banyak yang melaporkan merasa lebih sehat. Namun, setelah satu tahun, data asuransi kesehatan perusahaan justru menunjukkan adanya lonjakan drastis jumlah karyawan yang mengalami kelelahan kronis (burnout) dan nyeri sendi. Manakah pernyataan berikut yang PALING MUNGKIN menjelaskan perbedaan kedua kondisi tersebut?', NULL, 'Fasilitas gym awalnya ramai dan karyawan merasa lebih sehat, tetapi setahun kemudian burnout dan nyeri sendi meningkat. Peningkatan beban kerja yang membuat karyawan berolahraga berat setelah lembur dapat menjelaskan kedua kondisi tersebut; aktivitas fisik intensif tanpa pemulihan cukup berpotensi menambah kelelahan dan nyeri.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
 (298, 4, 38, NULL, 18, 96, '96', 'SINGLE_CHOICE', 'Program Magang Bersertifikat kini menjadi prioritas bagi mahasiswa tingkat akhir untuk meningkatkan kesiapan kerja sebelum lulus. Perusahaan Teknologi XYZ merupakan salah satu mitra yang paling diminati karena memberikan bimbingan teknis yang intensif dan menawarkan jalur rekrutmen khusus bagi peserta magang yang berkinerja terbaik. Pengamat pendidikan menyebutkan bahwa tingginya minat mahasiswa ke perusahaan tersebut mencerminkan kekhawatiran mereka akan ketatnya persaingan di pasar tenaga kerja sektor digital. Berdasarkan paparan tersebut, manakah simpulan yang PALING TEPAT?', NULL, 'XYZ diminati karena bimbingan teknis intensif dan jalur rekrutmen khusus bagi peserta berkinerja terbaik. Minat mahasiswa juga dikaitkan dengan kekhawatiran terhadap persaingan kerja digital. Simpulan yang paling tepat menghubungkan partisipasi magang dengan harapan memperoleh kesiapan dan peluang karier, bukan menyatakan XYZ satu-satunya pilihan.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
-(299, 4, 38, NULL, 18, 97, '97', 'SINGLE_CHOICE', 'Selain lebih praktis, menggunakan layanan pesan-antar makanan sehat berbasis aplikasi memungkinkan seseorang untuk menjaga pola makan tanpa perlu berbelanja ke pasar. Pemilik kedai sayur tradisional menyebutkan bahwa omset penjualan sayur segar mereka menurun karena banyak ibu rumah tangga yang kini beralih menggunakan katering sehat berlangganan.\r\n\r\nTentukan apakah tiap pernyataan berikut memperkuat (M) atau tidak memperkuat (TM) pendapat pemilik kedai sayur tersebut.\r\n1. Membeli sayur di kedai tradisional memungkinkan pembeli untuk menawar harga agar lebih murah.\r\n2. Katering sehat menawarkan menu yang sudah dihitung kalorinya sehingga memudahkan orang yang sedang diet.\r\n3. Banyak ibu rumah tangga yang kini memiliki pekerjaan sampingan secara daring sehingga tidak sempat memasak.\r\n4. Harga bahan pangan di pasar tradisional mengalami penurunan signifikan dalam beberapa bulan terakhir.\r\n5. Testimoni mengenai keberhasilan menurunkan berat badan melalui katering sehat viral di media sosial.\r\n\r\nManakah pola jawaban yang benar untuk pernyataan 1 sampai 5?', NULL, 'Pendapat pemilik kedai adalah omzet turun karena pelanggan beralih ke katering sehat. Pernyataan yang memperkuat harus menjelaskan alasan perpindahan tersebut atau menunjukkan bahwa katering menggantikan pembelian sayur segar; pernyataan tentang harga tawar di kedai tradisional tidak mendukung penurunan omzet, sedangkan kemudahan katering dan keterbatasan waktu memasak mendukungnya.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 10:48:37'),
+(299, 4, 38, NULL, 18, 97, '97', 'MATRIX', 'Selain lebih praktis, menggunakan layanan pesan-antar makanan sehat berbasis aplikasi memungkinkan seseorang untuk menjaga pola makan tanpa perlu berbelanja ke pasar. Pemilik kedai sayur tradisional menyebutkan bahwa omset penjualan sayur segar mereka menurun karena banyak ibu rumah tangga yang kini beralih menggunakan katering sehat berlangganan.\r\n\r\nTentukan apakah tiap pernyataan berikut memperkuat (M) atau tidak memperkuat (TM) pendapat pemilik kedai sayur tersebut.', NULL, 'Pendapat pemilik kedai adalah omzet turun karena pelanggan beralih ke katering sehat. Pernyataan yang memperkuat harus menjelaskan alasan perpindahan tersebut atau menunjukkan bahwa katering menggantikan pembelian sayur segar; pernyataan tentang harga tawar di kedai tradisional tidak mendukung penurunan omzet, sedangkan kemudahan katering dan keterbatasan waktu memasak mendukungnya.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-22 03:00:12'),
 (300, 4, 38, NULL, 18, 98, '98', 'SINGLE_CHOICE', 'Ibu Puff membimbing Spongebob di kelas mengemudi berturut- turut selama 10 menit, 25 menit, 45 menit, 70 menit, dan 100 menit. Sementara itu, jarak yang ditempuh Ibu Puff saat kelas mengemudi tersebut adalah 3 km, 5 km, 8 km, 12 km, dan 17 km. Jika tren kenaikan waktu dan jarak ditempuh Ibu Puff bersifat konstan, berapakah waktu dan jarak yang ditempuh Ibu Puff pada bimbingan ketujuh?', NULL, 'Waktu berturut-turut 10, 25, 45, 70, 100 menit memiliki selisih +15, +20, +25, +30, sehingga selanjutnya +35 dan +40: waktu ketujuh = 175 menit. Jarak 3, 5, 8, 12, 17 km memiliki selisih +2, +3, +4, +5, lalu +6 dan +7: jarak ketujuh = 28 km. Jawaban A.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
 (301, 4, 38, NULL, 18, 99, '99', 'SINGLE_CHOICE', 'Jumlah buku Zahra adalah dua pertiga dari jumlah buku Fayla, sedangkan jumlah buku Farah adalah satu setengah kali jumlah buku Fayla. Jika selisih jumlah buku Farah dan Zahra adalah 50, berapakah jumlah buku ketiganya?', NULL, 'Misalkan jumlah buku Fayla = x. Maka Zahra = 2/3 x dan Farah = 3/2 x. Selisih Farah dan Zahra = (3/2 - 2/3) x = 5/6 x = 50, sehingga x = 60. Zahra = 40 dan Farah = 90, sehingga total ketiganya adalah 40 + 60 + 90 = 190 buku.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 10:55:31'),
 (302, 4, 38, NULL, 18, 100, '100', 'SINGLE_CHOICE', 'Manakah diantara bilangan berikut yang paling mendekati hasil penjumlahan 45% x 8 9 + 0,85 ?', NULL, 'Hitung 45% × 8/9 + 0,85. Nilainya 0,45 × 0,888… + 0,85 = 0,4 + 0,85 = 1,25 atau 125%. Namun opsi yang tercantum 32–40%, sehingga ada indikasi ekspresi atau tata letak pecahan pada PDF perlu diperiksa sebelum jawaban dipakai. Kunci resmi PU adalah D.', 'AUTHORED', 'DRAFT', 10.00, 0.00, NULL, 1, '2026-12-12 05:18:05', '2026-12-13 11:03:49'),
@@ -2956,6 +2970,27 @@ CREATE TABLE `question_items` (
   `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
+--
+-- Dumping data for table `question_items`
+--
+
+INSERT INTO `question_items` (`item_id`, `question_id`, `item_number`, `item_text`, `item_image_path`, `created_at`) VALUES
+(43, 204, 1, 'Kopi memiliki efek samping yang cukup berbahaya bagi tubuh.', NULL, '2026-12-22 03:00:12'),
+(44, 204, 2, 'Minum kopi membuat semakin sulit fokus dalam menjawab ujian karena lambatnya proses kognitif.', NULL, '2026-12-22 03:00:12'),
+(45, 204, 3, 'Seseorang rajin minum kopi pada masa mudanya namun terkena Alzheimer saat usia lanjut.', NULL, '2026-12-22 03:00:12'),
+(46, 204, 4, 'Minum kopi disarankan untuk individu yang memiliki asam lambung.', NULL, '2026-12-22 03:00:12'),
+(47, 204, 5, 'Seseorang meminum kopi saat ujian membantunya tetap fokus dan konsentrasi.', NULL, '2026-12-22 03:00:12'),
+(48, 259, 1, 'Banyak toko fisik yang tutup karena tidak mampu bersaing harga dengan toko daring.', NULL, '2026-12-22 03:00:12'),
+(49, 259, 2, 'Kemudahan akses internet hingga ke desa memudahkan masyarakat untuk berbelanja daring tanpa harus pergi ke kota.', NULL, '2026-12-22 03:00:12'),
+(50, 259, 3, 'Kurangnya regulasi hukum membuat banyak aksi penipuan yang merugikan penjual maupun pembeli dalam transaksi daring.', NULL, '2026-12-22 03:00:12'),
+(51, 259, 4, 'Saat krisis ekonomi, daya beli masyarakat menurun drastis sehingga penjualan di platform daring ikut merosot tajam.', NULL, '2026-12-22 03:00:12'),
+(52, 259, 5, 'Biaya pemasaran digital (iklan media sosial) saat krisis ekonomi semakin mahal seiring banyaknya pesaing yang berjualan daring.', NULL, '2026-12-22 03:00:12'),
+(53, 299, 1, 'Membeli sayur di kedai tradisional memungkinkan pembeli untuk menawar harga agar lebih murah.', NULL, '2026-12-22 03:00:12'),
+(54, 299, 2, 'Katering sehat menawarkan menu yang sudah dihitung kalorinya sehingga memudahkan orang yang sedang diet.', NULL, '2026-12-22 03:00:12'),
+(55, 299, 3, 'Banyak ibu rumah tangga yang kini memiliki pekerjaan sampingan secara daring sehingga tidak sempat memasak.', NULL, '2026-12-22 03:00:12'),
+(56, 299, 4, 'Harga bahan pangan di pasar tradisional mengalami penurunan signifikan dalam beberapa bulan terakhir.', NULL, '2026-12-22 03:00:12'),
+(57, 299, 5, 'Testimoni mengenai keberhasilan menurunkan berat badan melalui katering sehat viral di media sosial.', NULL, '2026-12-22 03:00:12');
+
 -- --------------------------------------------------------
 
 --
@@ -3011,6 +3046,19 @@ CREATE TABLE `quiz_answers` (
   `answered_at` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
+--
+-- Dumping data for table `quiz_answers`
+--
+
+INSERT INTO `quiz_answers` (`answer_id`, `session_id`, `question_id`, `question_item_id`, `selected_option_id`, `answer_text`, `is_correct`, `score_awarded`, `time_spent_seconds`, `answered_at`) VALUES
+(1, 5, 113, NULL, 654, 'D', 0, 0.00, NULL, '2026-12-21 18:25:03'),
+(2, 6, 113, NULL, 654, 'D', 0, 0.00, NULL, '2026-12-21 18:26:47'),
+(3, 10, 2, NULL, 5, 'E', 0, 0.00, NULL, '2026-12-22 00:36:43'),
+(4, 10, 3, NULL, 9, 'C', 1, 10.00, NULL, '2026-12-22 00:36:43'),
+(5, 10, 4, NULL, 17, 'E', 0, 0.00, NULL, '2026-12-22 00:36:43'),
+(6, 10, 5, NULL, 20, 'B', 0, 0.00, NULL, '2026-12-22 00:36:43'),
+(7, 10, 6, NULL, 25, 'A', 0, 0.00, NULL, '2026-12-22 00:36:43');
+
 -- --------------------------------------------------------
 
 --
@@ -3042,7 +3090,15 @@ CREATE TABLE `quiz_sessions` (
 
 INSERT INTO `quiz_sessions` (`session_id`, `user_id`, `category_id`, `level_id`, `attempt_number`, `session_status`, `started_at`, `finished_at`, `total_questions`, `answered_count`, `correct_count`, `incorrect_count`, `unanswered_count`, `total_score`, `max_score`, `duration_seconds`) VALUES
 (1, 1, 2, 4, 1, 'IN_PROGRESS', '2026-12-12 15:39:42', NULL, 10, 0, 0, 0, 0, 0.00, 100.00, NULL),
-(2, 1, 2, 4, 2, 'IN_PROGRESS', '2026-12-12 16:01:30', NULL, 10, 0, 0, 0, 0, 0.00, 100.00, NULL);
+(2, 1, 2, 4, 2, 'IN_PROGRESS', '2026-12-12 16:01:30', NULL, 10, 0, 0, 0, 0, 0.00, 100.00, NULL),
+(3, 2, 4, 30, 1, 'COMPLETED', '2026-12-21 16:50:53', '2026-12-21 16:51:07', 10, 0, 0, 0, 10, 0.00, 100.00, 14),
+(4, 5, 2, 8, 1, 'COMPLETED', '2026-12-21 17:20:59', '2026-12-21 17:21:05', 10, 0, 0, 0, 10, 0.00, 100.00, 6),
+(5, 2, 3, 5, 1, 'COMPLETED', '2026-12-21 18:24:08', '2026-12-21 18:25:03', 10, 1, 0, 1, 9, 0.00, 100.00, 55),
+(6, 2, 3, 5, 2, 'COMPLETED', '2026-12-21 18:25:37', '2026-12-21 18:26:47', 10, 1, 0, 1, 9, 0.00, 100.00, 70),
+(7, 2, 3, 5, 3, 'COMPLETED', '2026-12-21 18:27:07', '2026-12-21 18:27:19', 10, 0, 0, 0, 10, 0.00, 100.00, 12),
+(8, 2, 3, 13, 1, 'COMPLETED', '2026-12-21 18:29:53', '2026-12-21 18:29:57', 10, 0, 0, 0, 10, 0.00, 100.00, 4),
+(9, 2, 3, 17, 1, 'COMPLETED', '2026-12-21 18:41:37', '2026-12-21 18:41:40', 10, 0, 0, 0, 10, 0.00, 100.00, 3),
+(10, 2, 2, 4, 1, 'COMPLETED', '2026-12-22 00:35:49', '2026-12-22 00:36:43', 10, 5, 1, 4, 5, 10.00, 100.00, 54);
 
 -- --------------------------------------------------------
 
@@ -3084,7 +3140,87 @@ INSERT INTO `quiz_session_questions` (`session_question_id`, `session_id`, `ques
 (17, 2, 8, 7, 'NOT_ANSWERED', NULL, NULL),
 (18, 2, 9, 8, 'NOT_ANSWERED', NULL, NULL),
 (19, 2, 10, 9, 'NOT_ANSWERED', NULL, NULL),
-(20, 2, 11, 10, 'NOT_ANSWERED', NULL, NULL);
+(20, 2, 11, 10, 'NOT_ANSWERED', NULL, NULL),
+(21, 3, 273, 1, 'NOT_ANSWERED', NULL, NULL),
+(22, 3, 274, 2, 'NOT_ANSWERED', NULL, NULL),
+(23, 3, 275, 3, 'NOT_ANSWERED', NULL, NULL),
+(24, 3, 276, 4, 'NOT_ANSWERED', NULL, NULL),
+(25, 3, 277, 5, 'NOT_ANSWERED', NULL, NULL),
+(26, 3, 278, 6, 'NOT_ANSWERED', NULL, NULL),
+(27, 3, 279, 7, 'NOT_ANSWERED', NULL, NULL),
+(28, 3, 280, 8, 'NOT_ANSWERED', NULL, NULL),
+(29, 3, 281, 9, 'NOT_ANSWERED', NULL, NULL),
+(30, 3, 282, 10, 'NOT_ANSWERED', NULL, NULL),
+(31, 4, 12, 1, 'NOT_ANSWERED', NULL, NULL),
+(32, 4, 13, 2, 'NOT_ANSWERED', NULL, NULL),
+(33, 4, 14, 3, 'NOT_ANSWERED', NULL, NULL),
+(34, 4, 15, 4, 'NOT_ANSWERED', NULL, NULL),
+(35, 4, 16, 5, 'NOT_ANSWERED', NULL, NULL),
+(36, 4, 17, 6, 'NOT_ANSWERED', NULL, NULL),
+(37, 4, 18, 7, 'NOT_ANSWERED', NULL, NULL),
+(38, 4, 19, 8, 'NOT_ANSWERED', NULL, NULL),
+(39, 4, 20, 9, 'NOT_ANSWERED', NULL, NULL),
+(40, 4, 21, 10, 'NOT_ANSWERED', NULL, NULL),
+(41, 5, 113, 1, 'ANSWERED', NULL, '2026-12-21 18:25:04'),
+(42, 5, 114, 2, 'NOT_ANSWERED', NULL, NULL),
+(43, 5, 115, 3, 'NOT_ANSWERED', NULL, NULL),
+(44, 5, 116, 4, 'NOT_ANSWERED', NULL, NULL),
+(45, 5, 117, 5, 'NOT_ANSWERED', NULL, NULL),
+(46, 5, 118, 6, 'NOT_ANSWERED', NULL, NULL),
+(47, 5, 119, 7, 'NOT_ANSWERED', NULL, NULL),
+(48, 5, 120, 8, 'NOT_ANSWERED', NULL, NULL),
+(49, 5, 121, 9, 'NOT_ANSWERED', NULL, NULL),
+(50, 5, 122, 10, 'NOT_ANSWERED', NULL, NULL),
+(51, 6, 113, 1, 'ANSWERED', NULL, '2026-12-21 18:26:48'),
+(52, 6, 114, 2, 'NOT_ANSWERED', NULL, NULL),
+(53, 6, 115, 3, 'NOT_ANSWERED', NULL, NULL),
+(54, 6, 116, 4, 'NOT_ANSWERED', NULL, NULL),
+(55, 6, 117, 5, 'NOT_ANSWERED', NULL, NULL),
+(56, 6, 118, 6, 'NOT_ANSWERED', NULL, NULL),
+(57, 6, 119, 7, 'NOT_ANSWERED', NULL, NULL),
+(58, 6, 120, 8, 'NOT_ANSWERED', NULL, NULL),
+(59, 6, 121, 9, 'NOT_ANSWERED', NULL, NULL),
+(60, 6, 122, 10, 'NOT_ANSWERED', NULL, NULL),
+(61, 7, 113, 1, 'NOT_ANSWERED', NULL, NULL),
+(62, 7, 114, 2, 'NOT_ANSWERED', NULL, NULL),
+(63, 7, 115, 3, 'NOT_ANSWERED', NULL, NULL),
+(64, 7, 116, 4, 'NOT_ANSWERED', NULL, NULL),
+(65, 7, 117, 5, 'NOT_ANSWERED', NULL, NULL),
+(66, 7, 118, 6, 'NOT_ANSWERED', NULL, NULL),
+(67, 7, 119, 7, 'NOT_ANSWERED', NULL, NULL),
+(68, 7, 120, 8, 'NOT_ANSWERED', NULL, NULL),
+(69, 7, 121, 9, 'NOT_ANSWERED', NULL, NULL),
+(70, 7, 122, 10, 'NOT_ANSWERED', NULL, NULL),
+(71, 8, 133, 1, 'NOT_ANSWERED', NULL, NULL),
+(72, 8, 134, 2, 'NOT_ANSWERED', NULL, NULL),
+(73, 8, 135, 3, 'NOT_ANSWERED', NULL, NULL),
+(74, 8, 136, 4, 'NOT_ANSWERED', NULL, NULL),
+(75, 8, 137, 5, 'NOT_ANSWERED', NULL, NULL),
+(76, 8, 138, 6, 'NOT_ANSWERED', NULL, NULL),
+(77, 8, 139, 7, 'NOT_ANSWERED', NULL, NULL),
+(78, 8, 140, 8, 'NOT_ANSWERED', NULL, NULL),
+(79, 8, 141, 9, 'NOT_ANSWERED', NULL, NULL),
+(80, 8, 142, 10, 'NOT_ANSWERED', NULL, NULL),
+(81, 9, 143, 1, 'NOT_ANSWERED', NULL, NULL),
+(82, 9, 144, 2, 'NOT_ANSWERED', NULL, NULL),
+(83, 9, 145, 3, 'NOT_ANSWERED', NULL, NULL),
+(84, 9, 146, 4, 'NOT_ANSWERED', NULL, NULL),
+(85, 9, 147, 5, 'NOT_ANSWERED', NULL, NULL),
+(86, 9, 148, 6, 'NOT_ANSWERED', NULL, NULL),
+(87, 9, 149, 7, 'NOT_ANSWERED', NULL, NULL),
+(88, 9, 150, 8, 'NOT_ANSWERED', NULL, NULL),
+(89, 9, 151, 9, 'NOT_ANSWERED', NULL, NULL),
+(90, 9, 152, 10, 'NOT_ANSWERED', NULL, NULL),
+(91, 10, 2, 1, 'ANSWERED', NULL, '2026-12-22 00:36:43'),
+(92, 10, 3, 2, 'ANSWERED', NULL, '2026-12-22 00:36:43'),
+(93, 10, 4, 3, 'ANSWERED', NULL, '2026-12-22 00:36:43'),
+(94, 10, 5, 4, 'ANSWERED', NULL, '2026-12-22 00:36:43'),
+(95, 10, 6, 5, 'ANSWERED', NULL, '2026-12-22 00:36:43'),
+(96, 10, 7, 6, 'NOT_ANSWERED', NULL, NULL),
+(97, 10, 8, 7, 'NOT_ANSWERED', NULL, NULL),
+(98, 10, 9, 8, 'NOT_ANSWERED', NULL, NULL),
+(99, 10, 10, 9, 'NOT_ANSWERED', NULL, NULL),
+(100, 10, 11, 10, 'NOT_ANSWERED', NULL, NULL);
 
 -- --------------------------------------------------------
 
@@ -3215,7 +3351,11 @@ CREATE TABLE `users` (
 
 INSERT INTO `users` (`user_id`, `display_name`, `password_hash`, `avatar_path`, `is_active`, `created_at`, `last_active_at`) VALUES
 (1, 'QUIBEE_TEST', NULL, NULL, 1, '2026-12-12 07:39:04', NULL),
-(2, 'liya', 'f98a81f76a30f8d6272714f4bc6b0943:799f13d1771e7e1d9fb5af194cd51a80c7ea4d11009833b3f5a54e1347379054', NULL, 1, '2026-12-13 11:41:39', '2026-12-13 20:13:23');
+(2, 'liya', 'f98a81f76a30f8d6272714f4bc6b0943:799f13d1771e7e1d9fb5af194cd51a80c7ea4d11009833b3f5a54e1347379054', NULL, 1, '2026-12-13 11:41:39', '2026-12-22 11:03:51'),
+(3, 'siti', 'b2acfbd5131c63bbb7a49437d9c843cd:b249b9505ba3c53e04f2e88713a818caa89a277eed40d478b0141764a1ca9bbf', NULL, 1, '2026-12-18 11:43:49', '2026-12-18 19:43:49'),
+(4, 'veby', 'b6b281365ee06dbbc255618cafc153cf:88fdc9c85a776c38109055de4175549c5d47e26112b249762e7f794a93cbabda', NULL, 1, '2026-12-19 21:37:04', '2026-12-20 05:37:04'),
+(5, 'lia', '4877fd148d589433b858804d6d886241:6d45886303fd3a6bcbd24deac65d4050201a946689d3c73b1052491abfaff7ff', NULL, 1, '2026-12-21 09:19:25', '2026-12-21 17:27:33'),
+(6, 'leni', '2f4970307439566c234d7cc366a9cf25:93f036b53adaaa5fbc59f704ad9db84504fa4364d5fd0dc8350d15eb5bde4ae5', NULL, 1, '2026-12-21 16:37:11', '2026-12-22 00:37:19');
 
 -- --------------------------------------------------------
 
@@ -3236,6 +3376,18 @@ CREATE TABLE `user_level_progress` (
   `completed_at` datetime DEFAULT NULL,
   `updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+--
+-- Dumping data for table `user_level_progress`
+--
+
+INSERT INTO `user_level_progress` (`progress_id`, `user_id`, `category_id`, `level_id`, `attempts_count`, `best_score`, `last_score`, `is_unlocked`, `is_completed`, `completed_at`, `updated_at`) VALUES
+(1, 2, 4, 30, 1, 0.00, 0.00, 1, 1, '2026-12-21 16:51:07', '2026-12-21 08:51:07'),
+(2, 5, 2, 8, 1, 0.00, 0.00, 1, 1, '2026-12-21 17:21:05', '2026-12-21 09:21:05'),
+(3, 2, 3, 5, 3, 0.00, 0.00, 1, 1, '2026-12-21 18:25:03', '2026-12-21 10:27:19'),
+(6, 2, 3, 13, 1, 0.00, 0.00, 1, 1, '2026-12-21 18:29:57', '2026-12-21 10:29:57'),
+(7, 2, 3, 17, 1, 0.00, 0.00, 1, 1, '2026-12-21 18:41:40', '2026-12-21 10:41:40'),
+(8, 2, 2, 4, 1, 10.00, 10.00, 1, 1, '2026-12-22 00:36:43', '2026-12-21 16:36:43');
 
 --
 -- Indexes for dumped tables
@@ -3347,7 +3499,7 @@ ALTER TABLE `user_level_progress`
 -- AUTO_INCREMENT for table `answer_options`
 --
 ALTER TABLE `answer_options`
-  MODIFY `option_id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2709;
+  MODIFY `option_id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2751;
 
 --
 -- AUTO_INCREMENT for table `categories`
@@ -3371,7 +3523,7 @@ ALTER TABLE `questions`
 -- AUTO_INCREMENT for table `question_items`
 --
 ALTER TABLE `question_items`
-  MODIFY `item_id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=43;
+  MODIFY `item_id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=58;
 
 --
 -- AUTO_INCREMENT for table `question_sources`
@@ -3383,19 +3535,19 @@ ALTER TABLE `question_sources`
 -- AUTO_INCREMENT for table `quiz_answers`
 --
 ALTER TABLE `quiz_answers`
-  MODIFY `answer_id` bigint UNSIGNED NOT NULL AUTO_INCREMENT;
+  MODIFY `answer_id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
 
 --
 -- AUTO_INCREMENT for table `quiz_sessions`
 --
 ALTER TABLE `quiz_sessions`
-  MODIFY `session_id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `session_id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
 
 --
 -- AUTO_INCREMENT for table `quiz_session_questions`
 --
 ALTER TABLE `quiz_session_questions`
-  MODIFY `session_question_id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=21;
+  MODIFY `session_question_id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=101;
 
 --
 -- AUTO_INCREMENT for table `stimuli`
@@ -3407,13 +3559,13 @@ ALTER TABLE `stimuli`
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `user_id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `user_id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 
 --
 -- AUTO_INCREMENT for table `user_level_progress`
 --
 ALTER TABLE `user_level_progress`
-  MODIFY `progress_id` bigint UNSIGNED NOT NULL AUTO_INCREMENT;
+  MODIFY `progress_id` bigint UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 
 --
 -- Constraints for dumped tables
