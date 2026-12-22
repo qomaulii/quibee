@@ -10,6 +10,7 @@ public class HalamanWelcome extends HalamanUtama {
     private final JTextField txtNama = new JTextField();
     private final JPasswordField txtPassword = new JPasswordField();
     private final JButton btnMasuk = UITheme.createPrimaryButton("Masuk");
+    private final JTextArea txtPesan = new JTextArea(" ");
 
     public HalamanWelcome(Main main) {
         super(main);
@@ -49,8 +50,16 @@ public class HalamanWelcome extends HalamanUtama {
         isi.add(gayaIsian(txtPassword));
         isi.add(Box.createVerticalStrut(10));
 
-        rata(lblPesan);
-        isi.add(lblPesan);
+        txtPesan.setFont(lblPesan.getFont());
+        txtPesan.setForeground(lblPesan.getForeground());
+        txtPesan.setEditable(false);
+        txtPesan.setFocusable(false);
+        txtPesan.setOpaque(false);
+        txtPesan.setLineWrap(true);
+        txtPesan.setWrapStyleWord(true);
+        txtPesan.setBorder(null);
+        rata(txtPesan);
+        isi.add(txtPesan);
         isi.add(Box.createVerticalStrut(14));
 
         rata(btnMasuk);
@@ -95,9 +104,13 @@ public class HalamanWelcome extends HalamanUtama {
 
     @Override
     protected void tampilkanPesan(String pesan, boolean galat) {
-        String aman = pesan.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;");
-        lblPesan.setText("<html><body style='width:340px'>" + aman + "</body></html>");
-        lblPesan.setForeground(galat ? UITheme.ERROR : UITheme.TEXT_SECONDARY);
+        txtPesan.setText(pesan);
+        txtPesan.setForeground(galat ? UITheme.ERROR : UITheme.TEXT_SECONDARY);
+        txtPesan.setPreferredSize(null);
+        txtPesan.setSize(340, Short.MAX_VALUE);
+        Dimension ukuran = new Dimension(340, txtPesan.getPreferredSize().height);
+        txtPesan.setPreferredSize(ukuran);
+        txtPesan.setMaximumSize(ukuran);
     }
 
     private void masuk() {

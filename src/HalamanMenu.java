@@ -103,9 +103,16 @@ public class HalamanMenu extends HalamanUtama {
     private void buatTombolLevel() {
         for (int level = 1; level <= 10; level++) {
             final int nomor = level;
-            JButton tombol = UITheme.createSecondaryButton(
-                    "<html><center>Level " + nomor + "<br><small>" + namaKesulitan(nomor)
-                    + "</small></center></html>");
+            JButton tombol = UITheme.createSecondaryButton("");
+            JLabel lblLevel = new JLabel("Level " + nomor, SwingConstants.CENTER);
+            lblLevel.setFont(UITheme.FONT_BUTTON);
+            lblLevel.setForeground(UITheme.TEXT_PRIMARY);
+            JLabel lblKesulitan = new JLabel(namaKesulitan(nomor), SwingConstants.CENTER);
+            lblKesulitan.setFont(UITheme.FONT_BUTTON.deriveFont(11f));
+            lblKesulitan.setForeground(UITheme.TEXT_PRIMARY);
+            tombol.setLayout(new GridLayout(2, 1));
+            tombol.add(lblLevel);
+            tombol.add(lblKesulitan);
             tombol.addActionListener(e -> mulai(nomor));
             panelLevel.add(tombol);
         }
