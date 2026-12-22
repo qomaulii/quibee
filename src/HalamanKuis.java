@@ -1,6 +1,5 @@
 import java.awt.*;
 import java.awt.event.*;
-import java.awt.image.BufferedImage;
 import java.util.ArrayList;
 import java.util.List;
 import javax.swing.*;
@@ -18,7 +17,8 @@ public class HalamanKuis extends HalamanUtama {
     private final List<JPanel> panelOpsi = new ArrayList<>();
     private final List<int[]> posisiOpsi = new ArrayList<>();
 
-    private final JLabel lblJudul = new JLabel(" "), lblNomor = new JLabel(" "), lblWaktu = new JLabel(" ");
+    private final JLabel lblJudul = new JLabel(" "), lblWaktu = new JLabel(" ");
+    protected final JLabel lblNomor = new JLabel(" ");
     private final JLabel lblPetunjuk = new JLabel(" "), lblStatus = new JLabel(" "), lblGambar = new JLabel();
     private final JPanel bingkaiGambar = UITheme.createImageFrame(lblGambar);
     private final JTextArea txtBacaan = UITheme.createTextArea(UITheme.FONT_BODY, UITheme.TEXT_SECONDARY);
@@ -96,10 +96,7 @@ public class HalamanKuis extends HalamanUtama {
         lblWaktu.setText(" ");
         tampilkanPesan(" ", false);
         kosongkanSoal();
-        worker = new QuizWorker(dao, main.getKategoriId(), main.getLevel(), this::mulaiKuis, pesan -> {
-            lblNomor.setText(" ");
-            tampilkanPesan(pesan, true);
-        });
+        worker = new QuizWorker(dao, main.getKategoriId(), main.getLevel(), this);
         worker.execute();
     }
 
@@ -115,7 +112,7 @@ public class HalamanKuis extends HalamanUtama {
         isiSoal.repaint();
     }
 
-    private void mulaiKuis(List<Question> hasil) {
+    public void mulaiKuis(List<Question> hasil) {
         daftarSoal.addAll(hasil);
         jawaban.clear();
         for (Question soal : daftarSoal) {
@@ -186,13 +183,17 @@ public class HalamanKuis extends HalamanUtama {
     }
 
     private void tampilkanGambar() {
-        BufferedImage gambar = indeks < daftarSoal.size() ? daftarSoal.get(indeks).getGambar() : null;
+        ImageIcon gambar = indeks < daftarSoal.size() ? daftarSoal.get(indeks).getGambar() : null;
         bingkaiGambar.setVisible(gambar != null);
         if (gambar == null) {
             return;
         }
         int lebarTersedia = gulir.getViewport().getWidth() - 50;
-        ImageIcon ikon = UITheme.scaleImage(gambar, lebarTersedia > 0 ? lebarTersedia : 700, TINGGI_GAMBAR_MAKS);
+        double skala = Math.min(1.0, (double) (lebarTersedia > 0 ? lebarTersedia : 700) / gambar.getIconWidth());
+        skala = Math.min(skala, (double) TINGGI_GAMBAR_MAKS / gambar.getIconHeight());
+        int lebar = Math.max(1, (int) (gambar.getIconWidth() * skala));
+        int tinggi = Math.max(1, (int) (gambar.getIconHeight() * skala));
+        ImageIcon ikon = new ImageIcon(gambar.getImage().getScaledInstance(lebar, tinggi, Image.SCALE_SMOOTH));
         lblGambar.setIcon(ikon);
         bingkaiGambar.setMaximumSize(new Dimension(Integer.MAX_VALUE, ikon.getIconHeight() + 20));
         isiSoal.revalidate();
@@ -282,10 +283,10 @@ public class HalamanKuis extends HalamanUtama {
         int benar = Question.hitungBenar(daftarSoal, salinan);
         new QuizWorker.SimpanHasil(dao, main.getUserId(), main.getKategoriId(), main.getLevel(),
                 new ArrayList<>(daftarSoal), salinan, waktuHabis, penghitung.durasiDetik(),
-                gagal -> selesaiSimpan(benar, waktuHabis, gagal)).start();
+                benar, this).start();
     }
 
-    private void selesaiSimpan(int benar, boolean waktuHabis, String gagal) {
+    public void selesaiSimpan(int benar, boolean waktuHabis, String gagal) {
         btnMenu.setEnabled(true);
         main.setHasil(benar * POIN_PER_SOAL, benar);
         main.tampilkan(Main.HASIL);

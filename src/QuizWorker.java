@@ -1,9 +1,7 @@
-import java.awt.image.BufferedImage;
 import java.io.File;
 import java.util.List;
 import java.util.concurrent.ExecutionException;
-import java.util.function.Consumer;
-import javax.imageio.ImageIO;
+import javax.swing.ImageIcon;
 import javax.swing.JLabel;
 import javax.swing.SwingUtilities;
 import javax.swing.SwingWorker;
@@ -13,16 +11,13 @@ public class QuizWorker extends SwingWorker<List<Question>, Void> {
     private final QuizDAO dao;
     private final int kategoriId;
     private final int level;
-    private final Consumer<List<Question>> berhasil;
-    private final Consumer<String> gagal;
+    private final HalamanKuis halaman;
 
-    public QuizWorker(QuizDAO dao, int kategoriId, int level,
-            Consumer<List<Question>> berhasil, Consumer<String> gagal) {
+    public QuizWorker(QuizDAO dao, int kategoriId, int level, HalamanKuis halaman) {
         this.dao = dao;
         this.kategoriId = kategoriId;
         this.level = level;
-        this.berhasil = berhasil;
-        this.gagal = gagal;
+        this.halaman = halaman;
     }
 
     @Override
@@ -31,8 +26,10 @@ public class QuizWorker extends SwingWorker<List<Question>, Void> {
         for (Question soal : daftar) {
             String path = soal.getPathGambar();
             if (path != null && !path.isBlank() && new File(path).exists()) {
-                BufferedImage gambar = ImageIO.read(new File(path));
-                soal.setGambar(gambar);
+                ImageIcon gambar = new ImageIcon(path);
+                if (gambar.getIconWidth() > 0) {
+                    soal.setGambar(gambar);
+                }
             }
         }
         return daftar;
@@ -46,20 +43,22 @@ public class QuizWorker extends SwingWorker<List<Question>, Void> {
         try {
             List<Question> daftar = get();
             if (daftar.isEmpty()) {
-                gagal.accept("Soal untuk level ini belum tersedia.");
+                halaman.lblNomor.setText(" ");
+                halaman.tampilkanPesan("Soal untuk level ini belum tersedia.", true);
             } else {
-                berhasil.accept(daftar);
+                halaman.mulaiKuis(daftar);
             }
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
-            gagal.accept("Pemuatan soal dibatalkan.");
+            halaman.lblNomor.setText(" ");
+            halaman.tampilkanPesan("Pemuatan soal dibatalkan.", true);
         } catch (ExecutionException e) {
             Throwable penyebab = e.getCause() == null ? e : e.getCause();
-            gagal.accept("Gagal memuat soal: " + penyebab.getMessage());
+            halaman.lblNomor.setText(" ");
+            halaman.tampilkanPesan("Gagal memuat soal: " + penyebab.getMessage(), true);
         }
     }
 
-    // Hitung mundur kuis (implements Runnable): tiap 250 ms memperbarui label waktu di UI.
     public static class Penghitung implements Runnable {
         private final long batasNano;
         private final long mulaiNano = System.nanoTime();
@@ -111,7 +110,6 @@ public class QuizWorker extends SwingWorker<List<Question>, Void> {
         }
     }
 
-    // Simpan hasil kuis ke database (extends Thread), supaya UI tidak membeku.
     public static class SimpanHasil extends Thread {
         private final QuizDAO dao;
         private final int userId;
@@ -121,10 +119,11 @@ public class QuizWorker extends SwingWorker<List<Question>, Void> {
         private final List<int[]> jawaban;
         private final boolean waktuHabis;
         private final long durasi;
-        private final Consumer<String> selesai;
+        private final int benar;
+        private final HalamanKuis halaman;
 
         public SimpanHasil(QuizDAO dao, int userId, int kategoriId, int level, List<Question> soal,
-                List<int[]> jawaban, boolean waktuHabis, long durasi, Consumer<String> selesai) {
+                List<int[]> jawaban, boolean waktuHabis, long durasi, int benar, HalamanKuis halaman) {
             super("simpan-hasil");
             this.dao = dao;
             this.userId = userId;
@@ -134,7 +133,8 @@ public class QuizWorker extends SwingWorker<List<Question>, Void> {
             this.jawaban = jawaban;
             this.waktuHabis = waktuHabis;
             this.durasi = durasi;
-            this.selesai = selesai;
+            this.benar = benar;
+            this.halaman = halaman;
         }
 
         @Override
@@ -146,7 +146,7 @@ public class QuizWorker extends SwingWorker<List<Question>, Void> {
                 gagal = e.getMessage();
             }
             String pesan = gagal;
-            SwingUtilities.invokeLater(() -> selesai.accept(pesan));
+            SwingUtilities.invokeLater(() -> halaman.selesaiSimpan(benar, waktuHabis, pesan));
         }
     }
 }

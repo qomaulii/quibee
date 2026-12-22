@@ -1,6 +1,6 @@
-import java.awt.image.BufferedImage;
 import java.util.Arrays;
 import java.util.List;
+import javax.swing.ImageIcon;
 
 public class Question {
 
@@ -20,7 +20,7 @@ public class Question {
     private final List<String> pernyataan;
     private final List<String> kolom;
     private final int[] kunciBaris;
-    private BufferedImage gambar;
+    private ImageIcon gambar;
 
     public Question(int id, String tipe, String teks, String bacaan, String pathGambar,
             String penjelasan, List<String> label, List<String> opsi, List<Boolean> kunci,
@@ -138,11 +138,11 @@ public class Question {
         return pathGambar;
     }
 
-    public BufferedImage getGambar() {
+    public ImageIcon getGambar() {
         return gambar;
     }
 
-    public void setGambar(BufferedImage gambar) {
+    public void setGambar(ImageIcon gambar) {
         this.gambar = gambar;
     }
 
