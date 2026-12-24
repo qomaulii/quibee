@@ -16,11 +16,11 @@ public class HalamanMenu extends HalamanUtama {
     public HalamanMenu(Main main) {
         super(main);
         setLayout(new GridBagLayout());
-        add(buatKonten());
+        add(buatKonten()); 
         buatTombolLevel();
     }
 
-    private JPanel buatKonten() {
+    private JPanel buatKonten()  {
         JPanel kartu = buatKartu();
         kartu.setPreferredSize(new Dimension(760, 560));
 

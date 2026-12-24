@@ -99,7 +99,7 @@ public abstract class HalamanUtama extends JPanel {
         if (container instanceof JPanel || container instanceof JOptionPane) {
             container.setBackground(UITheme.DARK_NAVY);
         }
-        for (Component child : container.getComponents()) {
+        for (Component child : container.getComponents())  {
             if (child instanceof Container inner && !(child instanceof JButton)) {
                 paintDialog(inner);
             }

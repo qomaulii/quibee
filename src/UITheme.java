@@ -287,7 +287,7 @@ public final class UITheme {
         }
 
         @Override
-        public boolean getScrollableTracksViewportHeight() {
+        public boolean getScrollableTracksViewportHeight()  {
             return false;
         }
     }
